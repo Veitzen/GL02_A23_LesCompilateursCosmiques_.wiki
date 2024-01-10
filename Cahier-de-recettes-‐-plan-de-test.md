@@ -1,1 +1,1 @@
-mettre le lien vers le cahier de recette
+[Ci joint le cahier de recettes - plan de test](https://drive.google.com/file/d/1gcI9Q03RmXjfLbbYTv7T239zC_D6zDVh/view?usp=drive_link)
