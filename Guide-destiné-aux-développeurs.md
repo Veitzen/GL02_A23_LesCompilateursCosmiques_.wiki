@@ -327,4 +327,10 @@ Voici la liste des méthodes :
 * `menuVisualisationTauxOccupationSalles()` qui affiche le taux d'occupation des salles de l'école.
 * `menuClassementSalleParCapaciteDoccupation()` qui affiche par ordre décroissant la capacité des salles de l'école.
 
-
+# Piste d'évolutions
+Voici quelques pistes d'évolution du logiciel :
+ 
+* Création d'un mode admin et d'un mode étudiant/enseignant
+* L'ajout, la modification et la suppression d'un créneau d'enseignement
+* Réécriture des informations dans la console (créneaux notamment)
+* Ajout d'une fonctionnalité avertissant d'un chevauchement de créneaux de matières 
