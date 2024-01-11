@@ -26,5 +26,5 @@ avec :
 1,D1,P=**NOMBRE_ETUDIANTS**,H=**JOUR** **HEURE_DEBUT**-**HEURE_FIN**,F1,S=**NOM_SALLE**//  
 1,T1,P=**NOMBRE_ETUDIANTS**,H=**JOUR** **HEURE_DEBUT**-**HEURE_FIN**,F1,S=**NOM_SALLE**//  
 
-sachant que pour JOUR : L, MA, ME, J, V, S, D  _représentent les jours de la semaine_
+sachant que pour JOUR : L, MA, ME, J, V, S, D  _représentent les jours de la semaine_  
 et que les heures sont écrites sous le format : HH:MM
