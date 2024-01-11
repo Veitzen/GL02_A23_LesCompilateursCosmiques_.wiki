@@ -110,7 +110,7 @@ Cette fonctionnalité permet de :
 2- Il affiche la capacité de la salle demandée et demande à l'utilisateur s'il souhaite à nouveau chercher la capacité d'une salle.  
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/c76a5007-e3ac-4e51-bdad-e4ed86f8b85d)
 
-
+Si oui -> étape 1, Si non -> on revient au menu principal
 
 
 
