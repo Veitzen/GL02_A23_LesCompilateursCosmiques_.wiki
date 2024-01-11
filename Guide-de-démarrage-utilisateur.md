@@ -67,15 +67,33 @@ ex :
 
 # Utilisation et fonctionnalités
 
-Au lancement, le programme affiche les fonctionnalités qu'il propose :  
+Au lancement, le programme affiche les fonctionnalités qu'il propose via un **menu principal** :  
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/41982a72-2b1d-4462-80fb-91bb0e0ee901)
 
 Pour communiquer avec le programme, il suffit d'entrer les informations demandées via la console.
 
-Nous allons maintenant voir une à une le fonctionnement de chacunes des fonctionnalités :
+Nous allons maintenant voir une à une le fonctionnement de chacune des fonctionnalités :
 
 ## 1- Recherche de classe associée à un cours
 
+### Informations
+
+Cette fonctionnalité permet de :  
+- connaître toutes les salles où un cours se produit dans la semaine et également  
+- connaître les salles associées à un cours
+
+### Utilisation
+
+1- Le programme va simplement afficher toutes les salles où un cours se produit au moins 1 fois dans la semaine :  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/4a7151ea-4f17-4518-b976-36d69151c3d7)
+
+2- Il demande ensuite à l'utilisateur le nom du cours dont il souhaite connaître les salles associées :  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/11bd18da-3bbe-4a7a-b991-c386a24c0a7b)
+
+3- Il redemande à l'utilisateur s'il souhaite continuer à se renseigner sur des cours :  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/c1611222-3a3d-4e15-bf96-ea31bf0ab36e)
+
+Si oui -> étape 2, Si non -> on revient au menu principal
 
 
 
