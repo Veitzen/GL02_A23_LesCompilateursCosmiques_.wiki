@@ -65,6 +65,17 @@ sachant que TAUX_OCCUPATION doit seulement être écrit avec un % à la fin et p
 ex :  
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/13180d98-bb4a-4fa5-a138-806450d05b44)
 
+# Utilisation et fonctionnalités
+
+Au lancement, le programme affiche les fonctionnalités qu'il propose :  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/41982a72-2b1d-4462-80fb-91bb0e0ee901)
+
+Pour communiquer avec le programme, il suffit d'entrer les informations demandées via la console.
+
+Nous allons maintenant voir une à une le fonctionnement de chacunes des fonctionnalités :
+
+## 1- Recherche de classe associée à un cours
+
 
 
 
