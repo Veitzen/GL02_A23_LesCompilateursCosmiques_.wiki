@@ -58,7 +58,9 @@ Salle           |  Taux Occupation
 **NOM_SALLE**   |  **TAUX_OCCUPATION**  
 **NOM_SALLE**   |  **TAUX_OCCUPATION**  
 
-sachant que TAUX_OCCUPATION doit seulement être écrit avec un % à la fin et pas être mis au format pourcentage dans excel
+sachant que TAUX_OCCUPATION doit seulement être écrit avec un % à la fin et pas être mis au format pourcentage dans excel :
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/77218bee-2569-4d13-93c0-9e4d73251021)
+
 
 ex :  
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/13180d98-bb4a-4fa5-a138-806450d05b44)
