@@ -72,7 +72,7 @@ Au lancement, le programme affiche les fonctionnalités qu'il propose via un **m
 
 Pour communiquer avec le programme, il suffit d'entrer les informations demandées via la console.
 
-Nous allons maintenant voir une à une le fonctionnement de chacune des fonctionnalités :
+Nous allons maintenant voir une à une le fonctionnement de chacune des fonctionnalités.
 
 ## 1- Recherche de classe associée à un cours
 
