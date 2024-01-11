@@ -20,7 +20,7 @@ Il suffit de fournir au programme les informations sur les cours dans le fichier
 1,D1,P=24,H=L 8:00-10:00,F1,S=B201//
 1,T1,P=12,H=MA 10:00-13:00,F1,S=B007//
 
-avec:
+avec:\n
 +**NOM_MATIERE**
 1,C1,P=**NOMBRE_ETUDIANTS**,H=**JOUR** **HEURE_DEBUT**-**HEURE_FIN**,F1,S=**NOM_SALLE**//
 1,D1,P=**NOMBRE_ETUDIANTS**,H=**JOUR** **HEURE_DEBUT**-**HEURE_FIN**,F1,S=**NOM_SALLE**//
