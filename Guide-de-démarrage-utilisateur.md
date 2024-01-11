@@ -19,11 +19,14 @@ Le but de ce programme est de proposer un service de gestion des salles de class
 
 Il y a deux dataset à fournir au programme. Un sur les cours qui sont dispensés au sein de l'établissement et un qui renseigne le taux d'occupation de chaque salle.
 
-Il suffit de fournir au programme les informations sur les cours dans le fichier **Data** en **.txt** en respectant la syntaxe suivante :  
+## Cours dispensés
+
+Il suffit de fournir au programme les informations sur les cours dans un fichier **.txt** nommé "Data1", ou "Data2" etc ... Il doit être placé dans le dossier **Data**  en respectant la syntaxe suivante :  
 +CM10  
 1,C1,P=24,H=ME 8:00-10:00,F1,S=C002//  
 1,D1,P=24,H=L 8:00-10:00,F1,S=B201//  
 1,T1,P=12,H=MA 10:00-13:00,F1,S=B007//  
+...  
 
 avec :  
 +**NOM_MATIERE**  
@@ -33,3 +36,35 @@ avec :
 
 sachant que pour JOUR : L, MA, ME, J, V, S, D        _représentent les jours de la semaine_  
 et que les heures sont écrites sous le format : HH:MM
+
+ex :  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/0f6afb1f-dc88-4d65-a93a-75d9277e93da)
+
+
+## Taux d'occupation des salles
+
+Il suffit de fournir au programme les informations sur les taux d'occupation dans un fichier **.xlsx** nommé "TauxOccupationSalles". Il doit être placé dans le même dossier que le **Main** en respectant la syntaxe suivante :  
+Salle  |  Taux Occupation
+B103   |  58.67%  
+P101   |  48.00%  
+P104   |  52.00%  
+B102   |  2.67%  
+...  
+
+avec :  
+Salle           |  Taux Occupation
+**NOM_SALLE**   |  **TAUX_OCCUPATION**  
+**NOM_SALLE**   |  **TAUX_OCCUPATION**  
+**NOM_SALLE**   |  **TAUX_OCCUPATION**  
+**NOM_SALLE**   |  **TAUX_OCCUPATION**  
+
+sachant que TAUX_OCCUPATION doit seulement être écrit avec un % à la fin et pas être mis au format pourcentage dans excel
+
+ex :  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/13180d98-bb4a-4fa5-a138-806450d05b44)
+
+
+
+
+
+
