@@ -14,11 +14,11 @@ Le but de ce programme est de proposer un service de gestion des salles de class
 6 - Visualisation des taux des salles
 7 - Générer le classement des salles par capacité d'accueil 
 
-Il suffit de fournir au programme les informations sur les cours dans le fichier **Data** en .txt en respectant la syntaxe suivante :
-+CM10
-1,C1,P=24,H=ME 8:00-10:00,F1,S=C002//
-1,D1,P=24,H=L 8:00-10:00,F1,S=B201//
-1,T1,P=12,H=MA 10:00-13:00,F1,S=B007//
+Il suffit de fournir au programme les informations sur les cours dans le fichier **Data** en .txt en respectant la syntaxe suivante :  
++CM10  
+1,C1,P=24,H=ME 8:00-10:00,F1,S=C002//  
+1,D1,P=24,H=L 8:00-10:00,F1,S=B201//  
+1,T1,P=12,H=MA 10:00-13:00,F1,S=B007//  
 
 avec:  
 +**NOM_MATIERE**  
