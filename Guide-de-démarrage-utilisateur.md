@@ -2,3 +2,26 @@
 # Introduction
 
 Cette page est destinée aux utilisateurs qui seront amenés à utiliser le programme. Dans cette page, nous allons décrire l'organisation du programme et les éléments essentiels de son utilisation.
+
+# Utilisation cible
+
+Le but de ce programme est de proposer un service de gestion des salles de classes au sein d'un lieu d'enseignement type Université. Il propose les fonctionnalités suivantes :
+1 - Recherche de classe associée à un cours
+2 - Recherche de la capacité d'une salle
+3 - Recherche de la disponibilité d'une salle
+4 - Recherche de salle libre pour un créneau
+5 - Export de l'emploi du temps
+6 - Visualisation des taux des salles
+7 - Générer le classement des salles par capacité d'accueil 
+
+Il suffit de fournir au programme les informations sur les cours dans le fichier **Data** en .txt en respectant la syntaxe suivante :
++CM10
+1,C1,P=24,H=ME 8:00-10:00,F1,S=C002//
+1,D1,P=24,H=L 8:00-10:00,F1,S=B201//
+1,T1,P=12,H=MA 10:00-13:00,F1,S=B007//
+
+avec :
++NOM_MATIERE
+1,C1,P=_NOMBRE_ETUDIANTS_,H=JOUR HEURE_DEBUT-HEURE_FIN,F1,S=NOM_SALLE//
+1,D1,P=_NOMBRE_ETUDIANTS_,H=JOUR HEURE_DEBUT-HEURE_FIN,F1,S=NOM_SALLE//
+1,T1,P=_NOMBRE_ETUDIANTS_,H=JOUR HEURE_DEBUT-HEURE_FIN,F1,S=NOM_SALLE//
