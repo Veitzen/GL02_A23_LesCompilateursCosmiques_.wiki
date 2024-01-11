@@ -95,6 +95,21 @@ Cette fonctionnalité permet de :
 
 Si oui -> étape 2, Si non -> on revient au menu principal
 
+## 2 - Recherche de capacité d'une salle
+
+### Informations
+
+Cette fonctionnalité permet de :  
+- connaître la capacité d'une salle donnée
+
+### Utilisation
+
+1- Le programme demande le nom de la salle dont on souhaite connaître la capacité.  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/7f1d3815-94eb-46ec-a364-087d58187043)
+
+2- Il affiche la capacité de la salle demandée et demande à l'utilisateur s'il souhaite à nouveau chercher la capacité d'une salle.  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/c76a5007-e3ac-4e51-bdad-e4ed86f8b85d)
+
 
 
 
