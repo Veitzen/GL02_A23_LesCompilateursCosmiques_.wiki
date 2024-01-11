@@ -5,14 +5,14 @@ Cette page est destinée aux utilisateurs qui seront amenés à utiliser le prog
 
 # Utilisation cible
 
-Le but de ce programme est de proposer un service de gestion des salles de classes au sein d'un lieu d'enseignement type Université. Il propose les fonctionnalités suivantes :
-1 - Recherche de classe associée à un cours
-2 - Recherche de la capacité d'une salle
-3 - Recherche de la disponibilité d'une salle
-4 - Recherche de salle libre pour un créneau
-5 - Export de l'emploi du temps
-6 - Visualisation des taux des salles
-7 - Générer le classement des salles par capacité d'accueil 
+Le but de ce programme est de proposer un service de gestion des salles de classes au sein d'un lieu d'enseignement type Université. Il propose les fonctionnalités suivantes :  
+1 - Recherche de classe associée à un cours  
+2 - Recherche de la capacité d'une salle  
+3 - Recherche de la disponibilité d'une salle  
+4 - Recherche de salle libre pour un créneau  
+5 - Export de l'emploi du temps  
+6 - Visualisation des taux des salles  
+7 - Générer le classement des salles par capacité d'accueil   
 
 Il suffit de fournir au programme les informations sur les cours dans le fichier **Data** en .txt en respectant la syntaxe suivante :  
 +CM10  
@@ -20,7 +20,7 @@ Il suffit de fournir au programme les informations sur les cours dans le fichier
 1,D1,P=24,H=L 8:00-10:00,F1,S=B201//  
 1,T1,P=12,H=MA 10:00-13:00,F1,S=B007//  
 
-avec:  
+avec :  
 +**NOM_MATIERE**  
 1,C1,P=**NOMBRE_ETUDIANTS**,H=**JOUR** **HEURE_DEBUT**-**HEURE_FIN**,F1,S=**NOM_SALLE**//  
 1,D1,P=**NOMBRE_ETUDIANTS**,H=**JOUR** **HEURE_DEBUT**-**HEURE_FIN**,F1,S=**NOM_SALLE**//  
