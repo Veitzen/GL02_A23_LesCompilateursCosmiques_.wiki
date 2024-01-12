@@ -113,7 +113,7 @@ Cette fonctionnalité permet de :
 
 Si oui -> étape 1, Si non -> on revient au menu principal  
 
-## 3 - Recherche disponibilité d'une salle
+## 3 - Recherche de la disponibilité d'une salle
 
 ### Informations
 
@@ -131,5 +131,41 @@ Cette fonctionnalité permet de :
 3- Le programme demande si l'on souhaite retourner au menu principal ou si l'on souhaite le fermer.
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/77ad35db-1801-4fec-94f5-c78c81175854)
 
-Si oui -> on revient au menu principal, Si non -> on ferme le programme
+Si oui -> on revient au menu principal, Si non -> on ferme le programme  
 
+## 4 - Recherche de salle libre pour un créneau **/!\ (non fonctionnelle) /!\**  
+
+### Informations
+
+Cette fonctionnalité permet de :  
+- connaître quelles sont les salles disponibles pour un créneau donné
+
+### Utilisation
+
+**/!\ (non fonctionnelle) /!\**  
+
+## 5 - Export de l'emploi du temps  
+
+### Informations
+
+Cette fonctionnalité permet de :  
+- choisir des enseignements suivis et d'exporter un emploi du temps au format iCalendar associé à ces enseignements
+
+### Utilisation
+
+1- Le programme affiche tous les cours disponibles et demande à l'utilisateur de choisir un cours suivi.
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/75c88282-478d-457b-a095-be9c3471d847)
+
+2- Le programme demande à quel cours de la semaine l'utilisateur participe-t-il.  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/5d2c5848-93fb-43d9-a8ac-b6ff454fd8f8)
+
+3- Le programme demande à l'utilisateur s'il souhaite continuer à entrer des cours auxquels il participe.  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/4c51d703-481d-4d81-80f9-267dcd77eaeb)
+
+4- Le programme demande la date de début et de fin du calendrier respectant la syntaxe (yyyy-mm-dd).  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/d3a540d9-e9ef-44ab-a712-dc0af129f356)
+
+5- Le programme demande si l'utilisateur souhaite créer un autre calendrier.  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/3d4a285a-3977-45f6-b286-ed1d273d5beb)
+
+Si oui -> étape 1, Si non -> on revient au menu principal
