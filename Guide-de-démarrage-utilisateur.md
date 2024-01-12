@@ -201,3 +201,9 @@ Cette fonctionnalité permet de :
 
 1- Affichage du classement des salles par capacité d'accueil par ordre croissant.
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/8221dd2d-a7ea-4d4a-904a-780ee3262d07)
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/f0746a53-389d-4f2f-a0f5-907fa468b692)
+
+2- Le programme demande si l'on souhaite retourner au menu principal ou si l'on souhaite le fermer.
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/0769e3ae-58a7-4dae-b684-06d14f15c15e)
+
+Si oui -> on revient au menu principal, Si non -> on ferme le programme 
