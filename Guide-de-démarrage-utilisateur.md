@@ -10,7 +10,7 @@ Le but de ce programme est de proposer un service de gestion des salles de class
 1 - Recherche de classe associée à un cours  
 2 - Recherche de la capacité d'une salle  
 3 - Recherche de la disponibilité d'une salle  
-4 - Recherche de salle libre pour un créneau  
+4 - Recherche de salle libre pour un créneau   /!\ (non fonctionnelle) /!\  
 5 - Export de l'emploi du temps  
 6 - Visualisation des taux des salles  
 7 - Générer le classement des salles par capacité d'accueil   
