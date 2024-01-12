@@ -6,6 +6,7 @@ Cette page est destinée aux utilisateurs qui seront amenés à utiliser le prog
 # Utilisation cible
 
 Le but de ce programme est de proposer un service de gestion des salles de classes au sein d'un lieu d'enseignement type Université. Il propose les fonctionnalités suivantes :  
+  
 1 - Recherche de classe associée à un cours  
 2 - Recherche de la capacité d'une salle  
 3 - Recherche de la disponibilité d'une salle  
@@ -110,7 +111,25 @@ Cette fonctionnalité permet de :
 2- Il affiche la capacité de la salle demandée et demande à l'utilisateur s'il souhaite à nouveau chercher la capacité d'une salle.  
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/c76a5007-e3ac-4e51-bdad-e4ed86f8b85d)
 
-Si oui -> étape 1, Si non -> on revient au menu principal
+Si oui -> étape 1, Si non -> on revient au menu principal  
 
+## 3 - Recherche disponibilité d'une salle
 
+### Informations
+
+Cette fonctionnalité permet de :  
+- connaître à quels horaires une salle est-elle disponible
+
+### Utilisation
+
+1- Le programme demande le nom de la salle dont on souhaite connaître la disponibilité.  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/a9f1370e-516e-4b01-b88b-68f2369417a8)
+
+2- Il affiche les disponibilités de la salle demandée. Ces disponibilités sont affichées par intervalles de 30 minutes entre 8h00 et 21h00.  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/ef778c00-34bf-42e9-9aa3-3886926c0cdd)
+
+3- Le programme demande si l'on souhaite retourner au menu principal ou si l'on souhaite le fermer.
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/77ad35db-1801-4fec-94f5-c78c81175854)
+
+Si oui -> on revient au menu principal, Si non -> on ferme le programme
 
