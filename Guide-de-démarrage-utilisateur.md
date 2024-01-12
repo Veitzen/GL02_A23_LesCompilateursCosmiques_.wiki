@@ -18,7 +18,7 @@ Le but de ce programme est de proposer un service de gestion des salles de class
 
 # Données à fournir au programme
 
-Il y a deux dataset à fournir au programme. Un sur les cours qui sont dispensés au sein de l'établissement et un qui renseigne le taux d'occupation de chaque salle.
+Il y a un dataset à fournir au programme : sur les cours qui sont dispensés au sein de l'établissement.
 
 ## Cours dispensés
 
@@ -41,30 +41,6 @@ et que les heures sont écrites sous le format : HH:MM
 ex :  
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/0f6afb1f-dc88-4d65-a93a-75d9277e93da)
 
-
-## Taux d'occupation des salles
-
-Il suffit de fournir au programme les informations sur les taux d'occupation dans un fichier **.xlsx** nommé "TauxOccupationSalles". Il doit être placé dans le même dossier que le **Main** en respectant la syntaxe suivante :  
-Salle  |  Taux Occupation
-B103   |  58.67%  
-P101   |  48.00%  
-P104   |  52.00%  
-B102   |  2.67%  
-...  
-
-avec :  
-Salle           |  Taux Occupation
-**NOM_SALLE**   |  **TAUX_OCCUPATION**  
-**NOM_SALLE**   |  **TAUX_OCCUPATION**  
-**NOM_SALLE**   |  **TAUX_OCCUPATION**  
-**NOM_SALLE**   |  **TAUX_OCCUPATION**  
-
-sachant que TAUX_OCCUPATION doit seulement être écrit avec un % à la fin et pas être mis au format pourcentage dans excel :
-![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/77218bee-2569-4d13-93c0-9e4d73251021)
-
-
-ex :  
-![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/13180d98-bb4a-4fa5-a138-806450d05b44)
 
 # Utilisation et fonctionnalités
 
@@ -163,9 +139,52 @@ Cette fonctionnalité permet de :
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/4c51d703-481d-4d81-80f9-267dcd77eaeb)
 
 4- Le programme demande la date de début et de fin du calendrier respectant la syntaxe (yyyy-mm-dd).  
-![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/d3a540d9-e9ef-44ab-a712-dc0af129f356)
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/d3a540d9-e9ef-44ab-a712-dc0af129f356)  
+Le fichier iCalendar est crée dans le même dossier que le Main.js, sous le nom de "write.ics".
 
 5- Le programme demande si l'utilisateur souhaite créer un autre calendrier.  
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/3d4a285a-3977-45f6-b286-ed1d273d5beb)
 
-Si oui -> étape 1, Si non -> on revient au menu principal
+Si oui -> étape 1, Si non -> on revient au menu principal  
+
+## 6 - Visualisation des taux des salles
+
+### Informations
+
+Cette fonctionnalité permet de :  
+- visualiser le taux d'utilisation des salles via un affichage en console et la création d'un fichier .xlsx
+
+### Utilisation
+
+1- Affichage du taux d'occupation de toutes les salles existantes et création d'un fichier **.xlsx** nommé "TauxOccupationSalles" contenant ces données. Il est crée dans le même dossier que le Main.js.  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/39e0ef94-fcb3-4d93-9b79-39a807ce728d)
+
+3- Le programme demande si l'on souhaite retourner au menu principal ou si l'on souhaite le fermer.
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/0769e3ae-58a7-4dae-b684-06d14f15c15e)
+
+Si oui -> on revient au menu principal, Si non -> on ferme le programme 
+
+
+### Fichier Taux d'occupation des salles : TauxOccupationSalles.xlsx
+
+Il doit être crée dans le même dossier que le **Main** et respecte la syntaxe suivante :  
+Salle  |  Taux Occupation
+B103   |  58.67%  
+P101   |  48.00%  
+P104   |  52.00%  
+B102   |  2.67%  
+...  
+
+avec :  
+Salle           |  Taux Occupation
+**NOM_SALLE**   |  **TAUX_OCCUPATION**  
+**NOM_SALLE**   |  **TAUX_OCCUPATION**  
+**NOM_SALLE**   |  **TAUX_OCCUPATION**  
+**NOM_SALLE**   |  **TAUX_OCCUPATION**  
+
+sachant que TAUX_OCCUPATION est seulement être écrit avec un % à la fin et n'est pas mis au format pourcentage dans excel :
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/77218bee-2569-4d13-93c0-9e4d73251021)
+
+
+ex :  
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/13180d98-bb4a-4fa5-a138-806450d05b44)
