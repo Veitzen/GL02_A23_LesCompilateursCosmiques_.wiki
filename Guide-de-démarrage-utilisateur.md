@@ -169,7 +169,7 @@ Si oui -> on revient au menu principal, Si non -> on ferme le programme
 
 Il est crée dans le même dossier que le **Main** et respecte la syntaxe suivante :  
   
-Salle  |  Taux Occupation
+Salle  |  Taux Occupation  
 B103   |  58.67%  
 P101   |  48.00%  
 P104   |  52.00%  
@@ -188,4 +188,16 @@ sachant que TAUX_OCCUPATION est seulement être écrit avec un % à la fin et n'
 
 
 ex :  
-![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/13180d98-bb4a-4fa5-a138-806450d05b44)
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/13180d98-bb4a-4fa5-a138-806450d05b44)  
+
+## 7 - Générer le classement des salles par capacité d'accueil
+
+### Informations
+
+Cette fonctionnalité permet de :  
+- générer un classement de toutes les salles par capacité d'accueil par ordre croissant
+
+### Utilisation
+
+1- Affichage du classement des salles par capacité d'accueil par ordre croissant.
+![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/8221dd2d-a7ea-4d4a-904a-780ee3262d07)
