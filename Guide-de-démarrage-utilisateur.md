@@ -109,7 +109,7 @@ Cette fonctionnalité permet de :
 
 Si oui -> on revient au menu principal, Si non -> on ferme le programme  
 
-## 4 - Recherche de salle libre pour un créneau **/!\ (non fonctionnelle) /!\**  
+## 4 - Recherche de salle libre pour un créneau ** /!\ (non fonctionnelle) /!\ **  
 
 ### Informations
 
@@ -118,7 +118,7 @@ Cette fonctionnalité permet de :
 
 ### Utilisation
 
-**/!\ (non fonctionnelle) /!\**  
+** /!\ (non fonctionnelle) /!\ **  
 
 ## 5 - Export de l'emploi du temps  
 
@@ -156,7 +156,7 @@ Cette fonctionnalité permet de :
 
 ### Utilisation
 
-1- Affichage du taux d'occupation de toutes les salles existantes et création d'un fichier **.xlsx** nommé "TauxOccupationSalles" contenant ces données. Il est crée dans le même dossier que le Main.js.  
+1- Affichage du taux d'occupation de toutes les salles existantes et création d'un fichier **.xlsx** nommé **"TauxOccupationSalles"** contenant ces données. Il est crée dans le même dossier que le Main.js.  
 ![image](https://github.com/Veitzen/GL02_A23_LesCompilateursCosmiques_/assets/147445740/39e0ef94-fcb3-4d93-9b79-39a807ce728d)
 
 3- Le programme demande si l'on souhaite retourner au menu principal ou si l'on souhaite le fermer.
@@ -167,7 +167,8 @@ Si oui -> on revient au menu principal, Si non -> on ferme le programme
 
 ### Fichier Taux d'occupation des salles : TauxOccupationSalles.xlsx
 
-Il doit être crée dans le même dossier que le **Main** et respecte la syntaxe suivante :  
+Il est crée dans le même dossier que le **Main** et respecte la syntaxe suivante :  
+  
 Salle  |  Taux Occupation
 B103   |  58.67%  
 P101   |  48.00%  
@@ -176,7 +177,7 @@ B102   |  2.67%
 ...  
 
 avec :  
-Salle           |  Taux Occupation
+Salle           |  Taux Occupation  
 **NOM_SALLE**   |  **TAUX_OCCUPATION**  
 **NOM_SALLE**   |  **TAUX_OCCUPATION**  
 **NOM_SALLE**   |  **TAUX_OCCUPATION**  
